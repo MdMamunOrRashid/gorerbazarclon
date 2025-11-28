@@ -1,0 +1,205 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: rgb(236, 121, 13);
+    color: white;
+    text-align: center;
+    height: 5vh;
+    font-size: 16px;
+    padding-top: 5px;
+}
+.logo{
+    text-align: center;
+} 
+.logo img{
+    height: 70px;
+    padding: 5px;
+}
+.nav{
+    padding: 15px;
+    height: 70px;
+    background-color: rgb(243, 233, 233);
+}
+.nav ul {
+display: flex; 
+gap: 20px;
+}
+.nav ul li{
+    list-style: none;
+    font-size: 20px;
+}
+.nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+/* banner start  */
+.banner img{
+    width: 100%;
+}
+/* banner end  */
+
+/* product start  */
+.product-heading{
+    text-align: center;
+    font-size: 40px;
+    padding: 10px;
+    margin: 20px;
+}
+.product-list-box{
+    padding: 20px;
+}
+.product-list{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 100px;
+    padding: 0 50px;
+
+}
+.product{
+    width: 200px;
+    height: 360px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 10px;
+    text-align: center;
+    /* padding: 10px; */
+    /* background-color: aqua; */
+}
+.product img{
+    width: 200px;
+
+}
+.btn{
+    background-color: orangered;
+    color: white;
+    font-size: 20px;
+    width: 150px;
+    height: 200px;
+    text-align: center;
+    border-radius: 5px;
+    border: 1px solid rgb(212, 117, 82);
+}
+/* product end  */
+
+/* collection */
+.coll{
+    text-align: center;
+    padding: 50px;
+    /* margin: 25px; */
+}
+.collection-box{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 0 50px;
+
+}
+.collection-card{
+    width: 100px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 10px;
+    text-align: center;
+    /* margin: 50px; */
+
+}
+.collection-card img{
+    width: 100px;
+    height: 100px;
+}
+
+
+/* .collection-box{
+    display: flex; 
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width:20%px;
+    height: 100px;
+    padding: 50px;
+    margin-bottom: 100px;
+}
+.collection-card{
+    text-align: center;
+     width:20%px;
+    height: 100px;
+}
+.collection-card img{
+    height: 200px;
+    width: 200px;
+} */
+/* collection End */
+
+/* footer  */
+.footer{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    background-color: orangered;
+    color: white;
+
+}
+/* footer end  */
+/* i- m  */
+.m-i img{
+    position:fixed;
+    bottom: 0;
+    right: 0;
+    width: 100px;
+    height: 100px;
+  
+}
+/* i-m end  */
+.contact-police{
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    gap: -20px;
+    padding: 20px;
+
+}
+.brife{
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.brife img{
+    height: 70px;
+
+}
+.company{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+    
+.company ul li{
+    list-style: none;
+}
+
+.help{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+    
+.help ul li{
+    list-style: none;
+
+}
+
+
+
